@@ -1,12 +1,13 @@
 # Praktikum Modul 5 — Operation Geofront K12
 
 **Kelompok K12 · Prefix `192.217.0.0/16` · Project `K-12-MODUL-5`**
+
 ## Anggota Kelompok
 
-| Nama | NRP |
-| --- | --- |
-| Ndaru Satria Tama | 5027251124 |
-| Donnavie Aulia | 5027251093 |
+| Nama | NRP | Nomor Soal |
+| --- | --- | --- |
+| Ndaru Satria Tama | 5027251124 | 1–10 |
+| Donnavie Aulia | 5027251093 | 11–20 |
 
 Laporan konfigurasi dan pengujian soal 1–10, meliputi VLSM, pengalamatan IP, routing statis, NAT, firewall, layanan netcat, serta diagnosis dan pemulihan gangguan. Topologi terdiri atas 17 router, 25 host, 17 switch, satu NAT1, dan 59 koneksi. Node **Gendou** menggunakan role script **gendo**.
 
