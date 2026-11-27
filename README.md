@@ -5,7 +5,7 @@
 
 | Nama | NRP |
 | --- | --- |
-| NDARU SATRIA TAMA | 5027251124 |
+| Ndaru Satria Tama | 5027251124 |
 | Donnavie Aulia | 5027251093 |
 
 Laporan konfigurasi dan pengujian soal 1–10, meliputi VLSM, pengalamatan IP, routing statis, NAT, firewall, layanan netcat, serta diagnosis dan pemulihan gangguan. Topologi terdiri atas 17 router, 25 host, 17 switch, satu NAT1, dan 59 koneksi. Node **Gendou** menggunakan role script **gendo**.
