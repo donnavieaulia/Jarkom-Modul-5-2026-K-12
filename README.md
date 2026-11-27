@@ -9,6 +9,8 @@
 | Ndaru Satria Tama | 5027251124 | 1–10 |
 | Donnavie Aulia | 5027251093 | 11–20 |
 
+## Bagian I — Penyelesaian Soal 1–10
+
 Laporan konfigurasi dan pengujian soal 1–10, meliputi VLSM, pengalamatan IP, routing statis, NAT, firewall, layanan netcat, serta diagnosis dan pemulihan gangguan. Topologi terdiri atas 17 router, 25 host, 17 switch, satu NAT1, dan 59 koneksi. Node **Gendou** menggunakan role script **gendo**.
 
 **Hasil:** konfigurasi dan pengujian selesai; koneksi pulih setelah gangguan routing dan NAT. Paket `iptables` dan `netcat-traditional` terpasang pada ketiga MAGI, empat listener berjalan dengan `nc.traditional`, dan empat pesan dari Lilith berhasil diterima.
