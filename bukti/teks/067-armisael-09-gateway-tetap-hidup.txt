@@ -1,0 +1,11 @@
+Fri Nov 27 15:20:31 UTC 2026
+Armisael
+PING 192.217.4.81
+PING 192.217.4.81 (192.217.4.81) 56(84) bytes of data.
+64 bytes from 192.217.4.81: icmp_seq=1 ttl=64 time=0.224 ms
+64 bytes from 192.217.4.81: icmp_seq=2 ttl=64 time=0.312 ms
+64 bytes from 192.217.4.81: icmp_seq=3 ttl=64 time=0.238 ms
+
+--- 192.217.4.81 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2040ms
+rtt min/avg/max/mdev = 0.224/0.258/0.312/0.038 ms

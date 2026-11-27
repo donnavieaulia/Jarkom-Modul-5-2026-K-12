@@ -1,0 +1,20 @@
+Fri Nov 27 15:17:29 UTC 2026
+Armisael
+PING 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=110 time=21.9 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=110 time=22.1 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=110 time=22.5 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 21.941/22.196/22.538/0.251 ms
+PING deb.debian.org
+PING debian.map.fastlydns.net (146.75.46.132) 56(84) bytes of data.
+64 bytes from 146.75.46.132: icmp_seq=1 ttl=243 time=22.3 ms
+64 bytes from 146.75.46.132: icmp_seq=2 ttl=243 time=21.4 ms
+64 bytes from 146.75.46.132: icmp_seq=3 ttl=243 time=21.7 ms
+
+--- debian.map.fastlydns.net ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 21.386/21.800/22.281/0.368 ms

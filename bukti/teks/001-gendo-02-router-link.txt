@@ -1,0 +1,79 @@
+2026-11-27T15:16:11+00:00
+Gendo
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.109/30 
+eth1             UNKNOWN        192.217.4.113/30 
+eth2             UNKNOWN        192.217.4.117/30 
+eth3             UNKNOWN        192.217.4.121/30 
+eth4             UNKNOWN        192.217.4.125/30 
+eth5             UNKNOWN        192.217.4.129/30 
+eth6             UNKNOWN        192.217.4.133/30 
+eth7             UNKNOWN        192.217.4.105/30 
+eth8             UNKNOWN        192.168.122.79/24 
+default via 192.168.122.1 dev eth8 metric 8805 
+192.168.122.0/24 dev eth8 proto kernel scope link src 192.168.122.79 
+192.217.4.104/30 dev eth7 proto kernel scope link src 192.217.4.105 
+192.217.4.108/30 dev eth0 proto kernel scope link src 192.217.4.109 
+192.217.4.112/30 dev eth1 proto kernel scope link src 192.217.4.113 
+192.217.4.116/30 dev eth2 proto kernel scope link src 192.217.4.117 
+192.217.4.120/30 dev eth3 proto kernel scope link src 192.217.4.121 
+192.217.4.124/30 dev eth4 proto kernel scope link src 192.217.4.125 
+192.217.4.128/30 dev eth5 proto kernel scope link src 192.217.4.129 
+192.217.4.132/30 dev eth6 proto kernel scope link src 192.217.4.133 
+ip_forward=1
+CHECK LINK: eth0 -> 192.217.4.110
+PING 192.217.4.110 (192.217.4.110) from 192.217.4.109 eth0: 56(84) bytes of data.
+64 bytes from 192.217.4.110: icmp_seq=1 ttl=64 time=0.167 ms
+64 bytes from 192.217.4.110: icmp_seq=2 ttl=64 time=0.347 ms
+
+--- 192.217.4.110 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1018ms
+rtt min/avg/max/mdev = 0.167/0.257/0.347/0.090 ms
+CHECK LINK: eth1 -> 192.217.4.114
+PING 192.217.4.114 (192.217.4.114) from 192.217.4.113 eth1: 56(84) bytes of data.
+64 bytes from 192.217.4.114: icmp_seq=1 ttl=64 time=0.295 ms
+64 bytes from 192.217.4.114: icmp_seq=2 ttl=64 time=0.284 ms
+
+--- 192.217.4.114 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1022ms
+rtt min/avg/max/mdev = 0.284/0.289/0.295/0.005 ms
+CHECK LINK: eth2 -> 192.217.4.118
+PING 192.217.4.118 (192.217.4.118) from 192.217.4.117 eth2: 56(84) bytes of data.
+64 bytes from 192.217.4.118: icmp_seq=1 ttl=64 time=0.226 ms
+64 bytes from 192.217.4.118: icmp_seq=2 ttl=64 time=0.333 ms
+
+--- 192.217.4.118 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1021ms
+rtt min/avg/max/mdev = 0.226/0.279/0.333/0.053 ms
+CHECK LINK: eth3 -> 192.217.4.122
+PING 192.217.4.122 (192.217.4.122) from 192.217.4.121 eth3: 56(84) bytes of data.
+64 bytes from 192.217.4.122: icmp_seq=1 ttl=64 time=0.234 ms
+64 bytes from 192.217.4.122: icmp_seq=2 ttl=64 time=0.126 ms
+
+--- 192.217.4.122 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1022ms
+rtt min/avg/max/mdev = 0.126/0.180/0.234/0.054 ms
+CHECK LINK: eth4 -> 192.217.4.126
+PING 192.217.4.126 (192.217.4.126) from 192.217.4.125 eth4: 56(84) bytes of data.
+64 bytes from 192.217.4.126: icmp_seq=1 ttl=64 time=0.357 ms
+64 bytes from 192.217.4.126: icmp_seq=2 ttl=64 time=0.137 ms
+
+--- 192.217.4.126 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1022ms
+rtt min/avg/max/mdev = 0.137/0.247/0.357/0.110 ms
+CHECK LINK: eth5 -> 192.217.4.130
+PING 192.217.4.130 (192.217.4.130) from 192.217.4.129 eth5: 56(84) bytes of data.
+64 bytes from 192.217.4.130: icmp_seq=1 ttl=64 time=0.206 ms
+64 bytes from 192.217.4.130: icmp_seq=2 ttl=64 time=0.163 ms
+
+--- 192.217.4.130 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1023ms
+rtt min/avg/max/mdev = 0.163/0.184/0.206/0.021 ms
+CHECK LINK: eth6 -> 192.217.4.134
+PING 192.217.4.134 (192.217.4.134) from 192.217.4.133 eth6: 56(84) bytes of data.
+64 bytes from 192.217.4.134: icmp_seq=1 ttl=64 time=0.225 ms
+64 bytes from 192.217.4.134: icmp_seq=2 ttl=64 time=0.359 ms
+
+--- 192.217.4.134 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1023ms
+rtt min/avg/max/mdev = 0.225/0.292/0.359/0.067 ms

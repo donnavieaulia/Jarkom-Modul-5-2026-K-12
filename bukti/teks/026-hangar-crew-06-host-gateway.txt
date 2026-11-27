@@ -1,0 +1,14 @@
+2026-11-27T15:18:16+00:00
+Hangar-Crew
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.3.2/25 
+default via 192.217.3.1 dev eth0 
+192.217.3.0/25 dev eth0 proto kernel scope link src 192.217.3.2 
+PING 192.217.3.1 (192.217.3.1) 56(84) bytes of data.
+64 bytes from 192.217.3.1: icmp_seq=1 ttl=64 time=0.383 ms
+64 bytes from 192.217.3.1: icmp_seq=2 ttl=64 time=0.185 ms
+64 bytes from 192.217.3.1: icmp_seq=3 ttl=64 time=0.208 ms
+
+--- 192.217.3.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2074ms
+rtt min/avg/max/mdev = 0.185/0.258/0.383/0.088 ms

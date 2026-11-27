@@ -1,0 +1,14 @@
+2026-11-27T15:19:08+00:00
+Lilith
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.74/29 
+default via 192.217.4.73 dev eth0 
+192.217.4.72/29 dev eth0 proto kernel scope link src 192.217.4.74 
+PING 192.217.4.73 (192.217.4.73) 56(84) bytes of data.
+64 bytes from 192.217.4.73: icmp_seq=1 ttl=64 time=0.585 ms
+64 bytes from 192.217.4.73: icmp_seq=2 ttl=64 time=0.430 ms
+64 bytes from 192.217.4.73: icmp_seq=3 ttl=64 time=0.151 ms
+
+--- 192.217.4.73 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2074ms
+rtt min/avg/max/mdev = 0.151/0.388/0.585/0.179 ms

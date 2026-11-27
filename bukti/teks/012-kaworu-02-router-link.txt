@@ -1,0 +1,16 @@
+2026-11-27T15:16:58+00:00
+Kaworu
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.150/30 
+eth1             UNKNOWN        192.217.3.225/27 
+192.217.3.224/27 dev eth1 proto kernel scope link src 192.217.3.225 
+192.217.4.148/30 dev eth0 proto kernel scope link src 192.217.4.150 
+ip_forward=1
+CHECK LINK: eth0 -> 192.217.4.149
+PING 192.217.4.149 (192.217.4.149) from 192.217.4.150 eth0: 56(84) bytes of data.
+64 bytes from 192.217.4.149: icmp_seq=1 ttl=64 time=0.499 ms
+64 bytes from 192.217.4.149: icmp_seq=2 ttl=64 time=0.155 ms
+
+--- 192.217.4.149 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1042ms
+rtt min/avg/max/mdev = 0.155/0.327/0.499/0.172 ms

@@ -1,0 +1,16 @@
+2026-11-27T15:17:00+00:00
+Kensuke
+eth0             UNKNOWN        192.217.4.154/30 
+lo               UNKNOWN        127.0.0.1/8 
+eth1             UNKNOWN        192.217.3.129/26 
+192.217.3.128/26 dev eth1 proto kernel scope link src 192.217.3.129 
+192.217.4.152/30 dev eth0 proto kernel scope link src 192.217.4.154 
+ip_forward=1
+CHECK LINK: eth0 -> 192.217.4.153
+PING 192.217.4.153 (192.217.4.153) from 192.217.4.154 eth0: 56(84) bytes of data.
+64 bytes from 192.217.4.153: icmp_seq=1 ttl=64 time=0.179 ms
+64 bytes from 192.217.4.153: icmp_seq=2 ttl=64 time=0.111 ms
+
+--- 192.217.4.153 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1013ms
+rtt min/avg/max/mdev = 0.111/0.145/0.179/0.034 ms

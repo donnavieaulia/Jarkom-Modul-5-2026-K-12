@@ -1,0 +1,14 @@
+2026-11-27T15:18:54+00:00
+Magi-Melchior
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.60/29 
+default via 192.217.4.57 dev eth0 
+192.217.4.56/29 dev eth0 proto kernel scope link src 192.217.4.60 
+PING 192.217.4.57 (192.217.4.57) 56(84) bytes of data.
+64 bytes from 192.217.4.57: icmp_seq=1 ttl=64 time=0.639 ms
+64 bytes from 192.217.4.57: icmp_seq=2 ttl=64 time=0.493 ms
+64 bytes from 192.217.4.57: icmp_seq=3 ttl=64 time=0.229 ms
+
+--- 192.217.4.57 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2045ms
+rtt min/avg/max/mdev = 0.229/0.453/0.639/0.169 ms

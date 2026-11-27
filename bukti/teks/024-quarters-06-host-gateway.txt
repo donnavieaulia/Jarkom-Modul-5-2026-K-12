@@ -1,0 +1,14 @@
+2026-11-27T15:18:09+00:00
+Quarters
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.0.2/23 
+default via 192.217.0.1 dev eth0 
+192.217.0.0/23 dev eth0 proto kernel scope link src 192.217.0.2 
+PING 192.217.0.1 (192.217.0.1) 56(84) bytes of data.
+64 bytes from 192.217.0.1: icmp_seq=1 ttl=64 time=0.521 ms
+64 bytes from 192.217.0.1: icmp_seq=2 ttl=64 time=0.226 ms
+64 bytes from 192.217.0.1: icmp_seq=3 ttl=64 time=0.289 ms
+
+--- 192.217.0.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2081ms
+rtt min/avg/max/mdev = 0.226/0.345/0.521/0.126 ms

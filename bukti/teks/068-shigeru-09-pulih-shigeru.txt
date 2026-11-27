@@ -1,0 +1,9 @@
+1
+default via 192.217.4.129 dev eth0 proto static 
+192.217.4.80/29 dev eth1 proto kernel scope link src 192.217.4.81 
+192.217.4.88/29 via 192.217.4.162 dev eth2 proto static 
+192.217.4.128/30 dev eth0 proto kernel scope link src 192.217.4.130 
+192.217.4.160/30 dev eth2 proto kernel scope link src 192.217.4.161 
+0:	from all lookup local
+32766:	from all lookup main
+32767:	from all lookup default

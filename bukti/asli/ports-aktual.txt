@@ -1,0 +1,106 @@
+PORT AKTUAL DARI LINK PROJECT GNS3
+IP menggunakan prefix 192.217.0.0/16; nomor interface dibaca dari project.
+
+IMAGE NODE: ALPINET / DEBINET SESUAI MODUL
+Gendou: ardhptr21/alpinet:latest
+Yui: ardhptr21/alpinet:latest
+Hikari: ardhptr21/alpinet:latest
+Asuka: ardhptr21/alpinet:latest
+Kaji: ardhptr21/alpinet:latest
+Misato: ardhptr21/alpinet:latest
+Shigeru: ardhptr21/alpinet:latest
+Fuyutsuki: ardhptr21/alpinet:latest
+Rei: ardhptr21/alpinet:latest
+Mari: ardhptr21/alpinet:latest
+Shinji: ardhptr21/alpinet:latest
+Kaworu: ardhptr21/alpinet:latest
+Kensuke: ardhptr21/alpinet:latest
+Ritsuko: ardhptr21/alpinet:latest
+Makoto: ardhptr21/alpinet:latest
+Maya: ardhptr21/alpinet:latest
+Toji: ardhptr21/alpinet:latest
+Quarters: ardhptr21/debinet:latest
+Comm-Net: ardhptr21/debinet:latest
+Hangar-Crew: ardhptr21/debinet:latest
+Sachiel: ardhptr21/alpinet:latest
+Medic-Bay: ardhptr21/debinet:latest
+Pen-Pen: ardhptr21/debinet:latest
+Relay-Node: ardhptr21/debinet:latest
+Garden-Staff: ardhptr21/debinet:latest
+Dock-Crew: ardhptr21/debinet:latest
+Entry-Plug: ardhptr21/alpinet:latest
+Dummy-Plug: ardhptr21/alpinet:latest
+Magi-Casper: ardhptr21/debinet:latest
+Magi-Balthasar: ardhptr21/debinet:latest
+Magi-Melchior: ardhptr21/debinet:latest
+Unit-01: ardhptr21/debinet:latest
+Unit-02: ardhptr21/debinet:latest
+Unit-00: ardhptr21/debinet:latest
+Lilith: ardhptr21/debinet:latest
+Adam: ardhptr21/debinet:latest
+Zeruel: ardhptr21/debinet:latest
+Armisael: ardhptr21/debinet:latest
+Radar-Array: ardhptr21/debinet:latest
+Archive-Vault: ardhptr21/debinet:latest
+Spy: ardhptr21/alpinet:latest
+Tokyo3-Core: ardhptr21/debinet:latest
+
+Adam [eth0] <-> Switch-Dogma [e2]
+Archive-Vault [eth0] <-> Switch-Archive [e1]
+Armisael [eth0] <-> Switch-Monolith [e2]
+Asuka [eth0] <-> Gendou [eth2]
+Asuka [eth1] <-> Kensuke [eth0]
+Asuka [eth2] <-> Ritsuko [eth0]
+Asuka [eth3] <-> Switch-Archive [e0]
+Comm-Net [eth0] <-> Switch-Comm [e1]
+Dock-Crew [eth0] <-> Switch-Dock [e1]
+Dummy-Plug [eth0] <-> Switch-Lab [e2]
+Entry-Plug [eth0] <-> Switch-Lab [e1]
+Fuyutsuki [eth0] <-> Gendou [eth6]
+Fuyutsuki [eth2] <-> Maya [eth0]
+Fuyutsuki [eth3] <-> Switch-Terminal [e0]
+Fuyutsuki [eth1] <-> Toji [eth0]
+Garden-Staff [eth0] <-> Switch-Garden [e1]
+Gendou [eth1] <-> Hikari [eth0]
+Gendou [eth3] <-> Kaji [eth0]
+Gendou [eth4] <-> Misato [eth0]
+Gendou [eth8] <-> NAT1 [nat0]
+Gendou [eth5] <-> Shigeru [eth0]
+Gendou [eth7] <-> Switch-Cmd [e0]
+Gendou [eth0] <-> Yui [eth0]
+Hangar-Crew [eth0] <-> Switch-Hangar [e1]
+Hikari [eth1] <-> Kaworu [eth0]
+Hikari [eth2] <-> Switch-Comm [e0]
+Kaji [eth1] <-> Switch-Intel [e0]
+Kaworu [eth1] <-> Switch-Relay [e0]
+Kensuke [eth1] <-> Switch-Bunker [e0]
+Lilith [eth0] <-> Switch-Dogma [e1]
+Magi-Balthasar [eth0] <-> Switch-Terminal [e2]
+Magi-Casper [eth0] <-> Switch-Terminal [e3]
+Magi-Melchior [eth0] <-> Switch-Terminal [e1]
+Makoto [eth0] <-> Shigeru [eth2]
+Makoto [eth1] <-> Switch-Radar [e0]
+Mari [eth1] <-> Switch-Dock [e0]
+Mari [eth0] <-> Yui [eth2]
+Maya [eth1] <-> Switch-Medic [e0]
+Medic-Bay [eth0] <-> Switch-Medic [e1]
+Misato [eth1] <-> Switch-Cage [e0]
+Pen-Pen [eth0] <-> Switch-Medic [e2]
+Quarters [eth0] <-> Switch-Quarters [e1]
+Radar-Array [eth0] <-> Switch-Radar [e1]
+Rei [eth1] <-> Switch-Quarters [e0]
+Rei [eth0] <-> Yui [eth3]
+Relay-Node [eth0] <-> Switch-Relay [e1]
+Ritsuko [eth1] <-> Switch-Lab [e0]
+Sachiel [eth0] <-> Switch-Bunker [e1]
+Shigeru [eth1] <-> Switch-Monolith [e0]
+Shinji [eth1] <-> Switch-Garden [e0]
+Shinji [eth0] <-> Yui [eth4]
+Spy [eth0] <-> Switch-Intel [e1]
+Switch-Cage [e3] <-> Unit-00 [eth0]
+Switch-Cage [e1] <-> Unit-01 [eth0]
+Switch-Cage [e2] <-> Unit-02 [eth0]
+Switch-Cmd [e1] <-> Tokyo3-Core [eth0]
+Switch-Dogma [e0] <-> Toji [eth1]
+Switch-Hangar [e0] <-> Yui [eth1]
+Switch-Monolith [e1] <-> Zeruel [eth0]

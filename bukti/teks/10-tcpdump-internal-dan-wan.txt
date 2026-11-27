@@ -1,0 +1,57 @@
+GF_CAPTURE_INTERNAL
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth4, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:21:51.201243 IP 192.217.4.66 > 8.8.8.8: ICMP echo request, id 954, seq 1, length 64
+15:21:51.222184 IP 8.8.8.8 > 192.217.4.66: ICMP echo reply, id 954, seq 1, length 64
+15:21:52.202976 IP 192.217.4.66 > 8.8.8.8: ICMP echo request, id 954, seq 2, length 64
+15:21:52.225098 IP 8.8.8.8 > 192.217.4.66: ICMP echo reply, id 954, seq 2, length 64
+15:21:53.204281 IP 192.217.4.66 > 8.8.8.8: ICMP echo request, id 954, seq 3, length 64
+15:21:53.225467 IP 8.8.8.8 > 192.217.4.66: ICMP echo reply, id 954, seq 3, length 64
+15:21:56.425535 IP 192.217.4.67 > 8.8.8.8: ICMP echo request, id 956, seq 1, length 64
+15:21:56.447408 IP 8.8.8.8 > 192.217.4.67: ICMP echo reply, id 956, seq 1, length 64
+15:21:57.426529 IP 192.217.4.67 > 8.8.8.8: ICMP echo request, id 956, seq 2, length 64
+15:21:57.447556 IP 8.8.8.8 > 192.217.4.67: ICMP echo reply, id 956, seq 2, length 64
+15:21:58.428108 IP 192.217.4.67 > 8.8.8.8: ICMP echo request, id 956, seq 3, length 64
+15:21:58.449781 IP 8.8.8.8 > 192.217.4.67: ICMP echo reply, id 956, seq 3, length 64
+15:22:01.674432 IP 192.217.4.68 > 8.8.8.8: ICMP echo request, id 958, seq 1, length 64
+15:22:01.696254 IP 8.8.8.8 > 192.217.4.68: ICMP echo reply, id 958, seq 1, length 64
+15:22:02.675740 IP 192.217.4.68 > 8.8.8.8: ICMP echo request, id 958, seq 2, length 64
+15:22:02.697387 IP 8.8.8.8 > 192.217.4.68: ICMP echo reply, id 958, seq 2, length 64
+15:22:03.676599 IP 192.217.4.68 > 8.8.8.8: ICMP echo request, id 958, seq 3, length 64
+15:22:03.698179 IP 8.8.8.8 > 192.217.4.68: ICMP echo reply, id 958, seq 3, length 64
+
+18 packets captured
+18 packets received by filter
+0 packets dropped by kernel
+GF_CAPTURE_WAN
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth8, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:21:51.201266 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 954, seq 1, length 64
+15:21:51.222167 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 954, seq 1, length 64
+15:21:52.202991 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 954, seq 2, length 64
+15:21:52.225076 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 954, seq 2, length 64
+15:21:53.204297 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 954, seq 3, length 64
+15:21:53.225449 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 954, seq 3, length 64
+15:21:56.425558 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 956, seq 1, length 64
+15:21:56.447390 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 956, seq 1, length 64
+15:21:57.426543 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 956, seq 2, length 64
+15:21:57.447545 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 956, seq 2, length 64
+15:21:58.428129 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 956, seq 3, length 64
+15:21:58.449768 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 956, seq 3, length 64
+15:22:01.674457 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 958, seq 1, length 64
+15:22:01.696238 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 958, seq 1, length 64
+15:22:02.675756 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 958, seq 2, length 64
+15:22:02.697373 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 958, seq 2, length 64
+15:22:03.676613 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 958, seq 3, length 64
+15:22:03.698165 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 958, seq 3, length 64
+15:22:07.048947 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 960, seq 1, length 64
+15:22:08.094615 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 960, seq 2, length 64
+15:22:08.116036 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 960, seq 2, length 64
+15:22:09.097056 IP 192.168.122.79 > 8.8.8.8: ICMP echo request, id 960, seq 3, length 64
+15:22:09.118339 IP 8.8.8.8 > 192.168.122.79: ICMP echo reply, id 960, seq 3, length 64
+
+23 packets captured
+23 packets received by filter
+0 packets dropped by kernel
+
+

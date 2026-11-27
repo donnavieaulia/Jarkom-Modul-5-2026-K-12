@@ -1,0 +1,13 @@
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.66/29 
+default via 192.217.4.65 dev eth0 
+192.217.4.64/29 dev eth0 proto kernel scope link src 192.217.4.66 
+BOOT OK: Unit-01 stage=6
+PING 192.217.4.65 (192.217.4.65) 56(84) bytes of data.
+64 bytes from 192.217.4.65: icmp_seq=1 ttl=64 time=0.577 ms
+64 bytes from 192.217.4.65: icmp_seq=2 ttl=64 time=0.336 ms
+64 bytes from 192.217.4.65: icmp_seq=3 ttl=64 time=0.324 ms
+
+--- 192.217.4.65 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2064ms
+rtt min/avg/max/mdev = 0.324/0.412/0.577/0.116 ms

@@ -1,0 +1,26 @@
+2026-11-27T15:16:42+00:00
+Shigeru
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.130/30 
+eth1             UNKNOWN        192.217.4.81/29 
+eth2             UNKNOWN        192.217.4.161/30 
+192.217.4.80/29 dev eth1 proto kernel scope link src 192.217.4.81 
+192.217.4.128/30 dev eth0 proto kernel scope link src 192.217.4.130 
+192.217.4.160/30 dev eth2 proto kernel scope link src 192.217.4.161 
+ip_forward=1
+CHECK LINK: eth0 -> 192.217.4.129
+PING 192.217.4.129 (192.217.4.129) from 192.217.4.130 eth0: 56(84) bytes of data.
+64 bytes from 192.217.4.129: icmp_seq=1 ttl=64 time=0.166 ms
+64 bytes from 192.217.4.129: icmp_seq=2 ttl=64 time=0.302 ms
+
+--- 192.217.4.129 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1021ms
+rtt min/avg/max/mdev = 0.166/0.234/0.302/0.068 ms
+CHECK LINK: eth2 -> 192.217.4.162
+PING 192.217.4.162 (192.217.4.162) from 192.217.4.161 eth2: 56(84) bytes of data.
+64 bytes from 192.217.4.162: icmp_seq=1 ttl=64 time=0.284 ms
+64 bytes from 192.217.4.162: icmp_seq=2 ttl=64 time=0.156 ms
+
+--- 192.217.4.162 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1021ms
+rtt min/avg/max/mdev = 0.156/0.220/0.284/0.064 ms

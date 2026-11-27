@@ -1,0 +1,7 @@
+Fri Nov 27 15:50:49 UTC 2026
+iptables: install ok installed
+netcat-traditional: install ok installed
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                 
+LISTEN 0      1            0.0.0.0:5000      0.0.0.0:*    users:(("nc.traditional",pid=880,fd=3))
+listener_exe=/usr/bin/nc.traditional
+LISTEN 0      1      0.0.0.0:5000 0.0.0.0:* users:(("nc.traditional",pid=880,fd=3))

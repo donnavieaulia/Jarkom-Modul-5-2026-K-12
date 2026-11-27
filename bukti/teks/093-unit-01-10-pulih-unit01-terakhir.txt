@@ -1,0 +1,11 @@
+Fri Nov 27 15:22:12 UTC 2026
+Unit-01
+PING 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=110 time=21.7 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=110 time=22.3 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=110 time=22.1 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 21.713/22.050/22.340/0.258 ms

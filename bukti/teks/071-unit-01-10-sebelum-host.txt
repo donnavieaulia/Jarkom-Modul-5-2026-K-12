@@ -1,0 +1,20 @@
+Fri Nov 27 15:20:47 UTC 2026
+Unit-01
+PING 192.217.4.74
+PING 192.217.4.74 (192.217.4.74) 56(84) bytes of data.
+64 bytes from 192.217.4.74: icmp_seq=1 ttl=60 time=0.558 ms
+64 bytes from 192.217.4.74: icmp_seq=2 ttl=60 time=1.15 ms
+64 bytes from 192.217.4.74: icmp_seq=3 ttl=60 time=0.944 ms
+
+--- 192.217.4.74 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2006ms
+rtt min/avg/max/mdev = 0.558/0.882/1.145/0.243 ms
+PING 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=110 time=21.9 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=110 time=22.9 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=110 time=22.2 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 21.896/22.350/22.928/0.430 ms

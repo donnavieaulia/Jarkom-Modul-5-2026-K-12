@@ -1,0 +1,14 @@
+2026-11-27T15:18:23+00:00
+Medic-Bay
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.3.194/27 
+default via 192.217.3.193 dev eth0 
+192.217.3.192/27 dev eth0 proto kernel scope link src 192.217.3.194 
+PING 192.217.3.193 (192.217.3.193) 56(84) bytes of data.
+64 bytes from 192.217.3.193: icmp_seq=1 ttl=64 time=0.338 ms
+64 bytes from 192.217.3.193: icmp_seq=2 ttl=64 time=0.182 ms
+64 bytes from 192.217.3.193: icmp_seq=3 ttl=64 time=0.524 ms
+
+--- 192.217.3.193 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2077ms
+rtt min/avg/max/mdev = 0.182/0.348/0.524/0.139 ms

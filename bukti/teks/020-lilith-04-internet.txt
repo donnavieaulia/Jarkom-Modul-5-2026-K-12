@@ -1,0 +1,20 @@
+Fri Nov 27 15:17:35 UTC 2026
+Lilith
+PING 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=109 time=21.8 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=109 time=22.6 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=109 time=22.1 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 21.839/22.203/22.642/0.332 ms
+PING deb.debian.org
+PING debian.map.fastlydns.net (146.75.46.132) 56(84) bytes of data.
+64 bytes from 146.75.46.132: icmp_seq=1 ttl=242 time=21.2 ms
+64 bytes from 146.75.46.132: icmp_seq=2 ttl=242 time=21.6 ms
+64 bytes from 146.75.46.132: icmp_seq=3 ttl=242 time=22.0 ms
+
+--- debian.map.fastlydns.net ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 21.165/21.587/22.002/0.341 ms

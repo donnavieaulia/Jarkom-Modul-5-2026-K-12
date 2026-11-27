@@ -1,0 +1,5 @@
+-P POSTROUTING ACCEPT
+-A POSTROUTING -s 192.217.0.0/16 -o eth8 -j MASQUERADE
+Chain POSTROUTING (policy ACCEPT 21 packets, 1936 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1       32  2268 MASQUERADE  all  --  *      eth8    192.217.0.0/16       0.0.0.0/0           

@@ -1,0 +1,14 @@
+2026-11-27T15:19:28+00:00
+Spy
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.102/30 
+default via 192.217.4.101 dev eth0 
+192.217.4.100/30 dev eth0 proto kernel scope link src 192.217.4.102 
+PING 192.217.4.101 (192.217.4.101) 56(84) bytes of data.
+64 bytes from 192.217.4.101: icmp_seq=1 ttl=64 time=0.546 ms
+64 bytes from 192.217.4.101: icmp_seq=2 ttl=64 time=0.529 ms
+64 bytes from 192.217.4.101: icmp_seq=3 ttl=64 time=0.269 ms
+
+--- 192.217.4.101 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2058ms
+rtt min/avg/max/mdev = 0.269/0.448/0.546/0.126 ms

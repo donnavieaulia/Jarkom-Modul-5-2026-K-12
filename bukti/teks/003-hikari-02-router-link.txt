@@ -1,0 +1,26 @@
+2026-11-27T15:16:26+00:00
+Hikari
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UNKNOWN        192.217.4.114/30 
+eth1             UNKNOWN        192.217.4.149/30 
+eth2             UNKNOWN        192.217.2.1/24 
+192.217.2.0/24 dev eth2 proto kernel scope link src 192.217.2.1 
+192.217.4.112/30 dev eth0 proto kernel scope link src 192.217.4.114 
+192.217.4.148/30 dev eth1 proto kernel scope link src 192.217.4.149 
+ip_forward=1
+CHECK LINK: eth0 -> 192.217.4.113
+PING 192.217.4.113 (192.217.4.113) from 192.217.4.114 eth0: 56(84) bytes of data.
+64 bytes from 192.217.4.113: icmp_seq=1 ttl=64 time=0.182 ms
+64 bytes from 192.217.4.113: icmp_seq=2 ttl=64 time=0.304 ms
+
+--- 192.217.4.113 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1012ms
+rtt min/avg/max/mdev = 0.182/0.243/0.304/0.061 ms
+CHECK LINK: eth1 -> 192.217.4.150
+PING 192.217.4.150 (192.217.4.150) from 192.217.4.149 eth1: 56(84) bytes of data.
+64 bytes from 192.217.4.150: icmp_seq=1 ttl=64 time=0.180 ms
+64 bytes from 192.217.4.150: icmp_seq=2 ttl=64 time=0.189 ms
+
+--- 192.217.4.150 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1024ms
+rtt min/avg/max/mdev = 0.180/0.184/0.189/0.004 ms

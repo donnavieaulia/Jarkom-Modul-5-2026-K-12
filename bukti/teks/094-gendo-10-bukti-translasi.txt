@@ -1,0 +1,7 @@
+8605: eth8    inet 192.168.122.79/24 brd 192.168.122.255 scope global eth8\       valid_lft forever preferred_lft forever
+icmp     1 7 src=192.217.4.66 dst=8.8.8.8 type=8 code=0 id=954 src=8.8.8.8 dst=192.168.122.79 type=0 code=0 id=954 mark=0 use=1
+conntrack v1.4.8 (conntrack-tools): 2 flow entries have been shown.
+icmp     1 28 src=192.217.4.66 dst=8.8.8.8 type=8 code=0 id=961 src=8.8.8.8 dst=192.168.122.79 type=0 code=0 id=961 mark=0 use=1
+Chain POSTROUTING (policy ACCEPT 29 packets, 2608 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+   38  2772 MASQUERADE  all  --  *      eth8    192.217.0.0/16       0.0.0.0/0           
