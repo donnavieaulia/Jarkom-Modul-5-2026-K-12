@@ -29,6 +29,17 @@ Dokumentasi menyertakan **119 SS aktual dan 108 rekaman pengujian**. Lima exit `
 - [Nomor 8 — Layanan normal](#8-layanan-normal-pen-pen-dan-tokyo3-core)
 - [Nomor 9 — Perbaikan routing](#9-sabotase-routing-shigeru-dan-pemulihan-semua-penyebab)
 - [Nomor 10 — Perbaikan NAT](#10-sabotase-nat-cage-pada-misato-dan-gendo)
+- [Soal 11 – Casper harus jadi hantu](#soal-11)
+- [Soal 12 – Teknisi yang kelewat semangat](#soal-12)
+- [Soal 13 – Brankas Balthasar](#soal-13)
+- [Soal 14 – Jam kunjungan sang pinguin](#soal-14)
+- [Soal 15 – Banjir ping di pusat komando](#soal-15)
+- [Soal 16 – Pencuri yang mencoba setiap pintu](#soal-16)
+- [Soal 17 – Sihir hitam di jalur paket](#soal-17)
+- [Soal 18 – Gerbang Monolith dan Radar](#soal-18)
+- [Soal 19 – Hukuman untuk sang pengkhianat](#soal-19)
+- [Soal 20 – Uji kebakaran Geofront](#soal-20)
+- [Kendala](#kendala)
 - [Indeks seluruh bukti dan hasil pengujian](bukti/INDEX.md) · [Panduan upload](UPLOAD-GITHUB.md)
 
 ## Topologi dan konfigurasi acuan
