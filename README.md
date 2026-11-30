@@ -1850,6 +1850,13 @@ ping -c 3 -W 2 8.8.8.8
 
 File gambar ditautkan memakai path relatif sehingga tampil bersama README di repository. Folder `assets`, `bukti`, `scripts`, dan `sabotase` harus tetap berada pada tingkat yang sama dengan `README.md`.
 
+---
+
+## Bagian II — Penyelesaian Soal 11–20
+
+
+---
+
 ## Soal 11
 
 > **Casper harus jadi hantu:** Casper adalah MAGI paling rahasia. Kalau SEELE tahu ia masih hidup, mereka tahu ke mana harus menyerang. Tidak ada perangkat lain yang boleh mem-ping Casper, termasuk yang satu switch. Casper sendiri tetap boleh mem-ping siapa saja. Layanan TCP 5000 Casper tetap hidup. Buktikan ping ke Casper dari Balthasar dan Lilith gagal, sedangkan ping dari Casper ke keduanya berhasil.
@@ -1890,19 +1897,19 @@ Ping dari Balthasar ke Casper 100% packet loss.
 
 **Gambar 11.1: Ping Balthasar ke Casper**
 
-![Ping Balthasar ke Casper](bukti/soal11-balthasar.png)
+![Ping Balthasar ke Casper](bukti/ss/soal11-balthasar.png)
 
 Ping dari Lilith ke Casper juga 100% packet loss, tapi nc ke port 5000 berhasil dengan exit 0.
 
 **Gambar 11.2: Ping dan nc Lilith ke Casper**
 
-![Ping dan nc Lilith ke Casper](bukti/soal11-lilith.png)
+![Ping dan nc Lilith ke Casper](bukti/ss/soal11-lilith.png)
 
 Casper berhasil ping ke Balthasar dan Lilith. Counter `CASPER_GHOST` menunjukkan 9 paket yang di-drop, dan pesan dari Lilith tercatat di log listener port 5000.
 
 **Gambar 11.3: Ping Casper ke luar dan counter**
 
-![Ping Casper ke luar dan counter](bukti/soal11-casper.png)
+![Ping Casper ke luar dan counter](bukti/ss/soal11-casper.png)
 
 ---
 
@@ -1922,7 +1929,7 @@ sh /root/break_fw.sh
 
 **Gambar 12.1: Menjalankan break_fw.sh**
 
-![Menjalankan break_fw.sh](bukti/soal12-break-run.png)
+![Menjalankan break_fw.sh](bukti/ss/soal12-break-run.png)
 
 **2. Mengamati gejala**
 
@@ -1930,13 +1937,13 @@ Setelah script dijalankan, Casper tidak bisa ping 8.8.8.8, dan `apt-get update` 
 
 **Gambar 12.2: Gejala di Casper**
 
-![Gejala di Casper](bukti/soal12-gejala-casper.png)
+![Gejala di Casper](bukti/ss/soal12-gejala-casper.png)
 
 Unit-00 juga tidak bisa connect ke port 5000 Casper (exit 1).
 
 **Gambar 12.3: Gejala di Unit-00**
 
-![Gejala di Unit-00](bukti/soal12-gejala-unit00.png)
+![Gejala di Unit-00](bukti/ss/soal12-gejala-unit00.png)
 
 **3. Mencari penyebab**
 
@@ -1944,7 +1951,7 @@ Kondisi rule dicek dengan `iptables -S`, `iptables -nvL INPUT`, dan `iptables -n
 
 **Gambar 12.4: iptables setelah dirusak**
 
-![iptables setelah dirusak](bukti/soal12-iptables-rusak.png)
+![iptables setelah dirusak](bukti/ss/soal12-iptables-rusak.png)
 
 Dari hasil tersebut ditemukan 4 penyebab:
 
@@ -2002,25 +2009,25 @@ Setelah diperbaiki, Casper bisa ping 8.8.8.8 dan `apt-get update` berhasil.
 
 **Gambar 12.5: Casper setelah diperbaiki**
 
-![Casper setelah diperbaiki](bukti/soal12-fix-casper.png)
+![Casper setelah diperbaiki](bukti/ss/soal12-fix-casper.png)
 
 Unit-00 berhasil connect ke port 5000 Casper.
 
 **Gambar 12.6: Unit-00 ke Casper port 5000**
 
-![Unit-00 ke Casper port 5000](bukti/soal12-fix-unit00.png)
+![Unit-00 ke Casper port 5000](bukti/ss/soal12-fix-unit00.png)
 
 Ping dari Lilith ke Casper tetap gagal.
 
 **Gambar 12.7: Lilith tetap tidak bisa ping Casper**
 
-![Lilith tetap tidak bisa ping Casper](bukti/soal12-fix-lilith.png)
+![Lilith tetap tidak bisa ping Casper](bukti/ss/soal12-fix-lilith.png)
 
 Policy INPUT masih `DROP`. Counter menunjukkan 47 paket balasan (`ESTABLISHED`) diterima, 3 ping masuk dibuang lewat `CASPER_GHOST`, dan 1 koneksi ke port 5000 diterima. Pesan dari Unit-00 juga tercatat di log listener Casper.
 
 **Gambar 12.8: Counter INPUT Casper**
 
-![Counter INPUT Casper](bukti/soal12-fix-casper-counter.png)
+![Counter INPUT Casper](bukti/ss/soal12-fix-casper-counter.png)
 
 ---
 
@@ -2051,7 +2058,7 @@ iptables -C INPUT -j BALTH_VAULT 2>/dev/null || iptables -I INPUT 1 -j BALTH_VAU
 
 **Gambar 13.1: Rule Balthasar**
 
-![Rule Balthasar](bukti/soal13-balthasar-config.png)
+![Rule Balthasar](bukti/ss/soal13-balthasar-config.png)
 
 ### Testing
 
@@ -2077,25 +2084,25 @@ Unit-01 berhasil connect ke port 5000 dan 5001.
 
 **Gambar 13.2: Unit-01 ke Balthasar**
 
-![Unit-01 ke Balthasar](bukti/soal13-unit01.png)
+![Unit-01 ke Balthasar](bukti/ss/soal13-unit01.png)
 
 Lilith ditolak di kedua port dengan exit 1 dan durasi 0 detik.
 
 **Gambar 13.3: Lilith ke Balthasar**
 
-![Lilith ke Balthasar](bukti/soal13-lilith.png)
+![Lilith ke Balthasar](bukti/ss/soal13-lilith.png)
 
 Melchior yang satu switch juga ditolak seketika.
 
 **Gambar 13.4: Melchior ke Balthasar**
 
-![Melchior ke Balthasar](bukti/soal13-melchior.png)
+![Melchior ke Balthasar](bukti/ss/soal13-melchior.png)
 
 Balthasar tetap bisa ping 8.8.8.8. Counter REJECT menunjukkan 4 paket (2 dari Lilith dan 2 dari Melchior), dan pesan dari Unit-01 tercatat di log listener.
 
 **Gambar 13.5: Balthasar ping dan counter**
 
-![Balthasar ping dan counter](bukti/soal13-balthasar.png)
+![Balthasar ping dan counter](bukti/ss/soal13-balthasar.png)
 
 ---
 
@@ -2151,7 +2158,7 @@ done
 
 **Gambar 14.1: Rule Pen-Pen**
 
-![Rule Pen-Pen](bukti/soal14-penpen-config.png)
+![Rule Pen-Pen](bukti/ss/soal14-penpen-config.png)
 
 ### Testing
 
@@ -2176,51 +2183,51 @@ ping -c 2 -W 2 192.217.3.195
 
 **Gambar 14.2: Kondisi A di Pen-Pen**
 
-![Kondisi A di Pen-Pen](bukti/soal14-A-penpen.png)
+![Kondisi A di Pen-Pen](bukti/ss/soal14-A-penpen.png)
 
 Unit-01 berhasil ping Pen-Pen.
 
 **Gambar 14.3: Kondisi A Unit-01**
 
-![Kondisi A Unit-01](bukti/soal14-A-unit01.png)
+![Kondisi A Unit-01](bukti/ss/soal14-A-unit01.png)
 
 Lilith juga berhasil.
 
 **Gambar 14.4: Kondisi A Lilith**
 
-![Kondisi A Lilith](bukti/soal14-A-lilith.png)
+![Kondisi A Lilith](bukti/ss/soal14-A-lilith.png)
 
 Spy tetap ditolak (`Destination Port Unreachable`) karena termasuk Terduga Dummy System.
 
 **Gambar 14.5: Kondisi A Spy**
 
-![Kondisi A Spy](bukti/soal14-A-spy.png)
+![Kondisi A Spy](bukti/ss/soal14-A-spy.png)
 
 **Kondisi B (jadwal tidak cocok).** Jadwal diset 08.00-09.00 WIB (01.00-02.00 UTC), sedangkan saat itu pukul 13.32 UTC.
 
 **Gambar 14.6: Kondisi B di Pen-Pen**
 
-![Kondisi B di Pen-Pen](bukti/soal14-B-penpen.png)
+![Kondisi B di Pen-Pen](bukti/ss/soal14-B-penpen.png)
 
 Unit-01, Lilith, dan Spy semuanya ditolak.
 
 **Gambar 14.7: Kondisi B Unit-01**
 
-![Kondisi B Unit-01](bukti/soal14-B-unit01.png)
+![Kondisi B Unit-01](bukti/ss/soal14-B-unit01.png)
 
 **Gambar 14.8: Kondisi B Lilith**
 
-![Kondisi B Lilith](bukti/soal14-B-lilith.png)
+![Kondisi B Lilith](bukti/ss/soal14-B-lilith.png)
 
 **Gambar 14.9: Kondisi B Spy**
 
-![Kondisi B Spy](bukti/soal14-B-spy.png)
+![Kondisi B Spy](bukti/ss/soal14-B-spy.png)
 
 Counter REJECT untuk IP Unit-01 (`.4.66`), Lilith (`.4.74`), dan Spy (`.4.102`) masing-masing 2 paket.
 
 **Gambar 14.10: Counter kondisi B**
 
-![Counter kondisi B](bukti/soal14-B-counter.png)
+![Counter kondisi B](bukti/ss/soal14-B-counter.png)
 
 Setelah testing, variabel dikembalikan ke jadwal asli soal (Pilot 08.00-16.00 WIB, Staf 17.00-23.00 WIB).
 
@@ -2251,7 +2258,7 @@ iptables -C INPUT -j T3_PINGLIMIT 2>/dev/null || iptables -I INPUT 1 -j T3_PINGL
 
 **Gambar 15.1: Rule Tokyo3-Core**
 
-![Rule Tokyo3-Core](bukti/soal15-tokyo3-config.png)
+![Rule Tokyo3-Core](bukti/ss/soal15-tokyo3-config.png)
 
 ### Testing
 
@@ -2271,13 +2278,13 @@ Ping rapat dari Lilith (10 ping per detik) kehilangan 40% paket (30 dari 50 dite
 
 **Gambar 15.2: Ping dari Lilith**
 
-![Ping dari Lilith](bukti/soal15-lilith.png)
+![Ping dari Lilith](bukti/ss/soal15-lilith.png)
 
 Ping rapat dari Tokyo3-Core ke gateway 0% loss, jadi ping keluar tidak terkena limit. Counter menunjukkan 35 paket diterima dan 20 paket di-drop.
 
 **Gambar 15.3: Ping dari Tokyo3-Core dan counter**
 
-![Ping dari Tokyo3-Core dan counter](bukti/soal15-tokyo3.png)
+![Ping dari Tokyo3-Core dan counter](bukti/ss/soal15-tokyo3.png)
 
 ---
 
@@ -2307,7 +2314,7 @@ iptables -C INPUT -j T3_SCAN 2>/dev/null || iptables -I INPUT 1 -j T3_SCAN
 
 **Gambar 16.1: Rule T3_SCAN**
 
-![Rule T3_SCAN](bukti/soal16-tokyo3-config.png)
+![Rule T3_SCAN](bukti/ss/soal16-tokyo3-config.png)
 
 ### Testing
 
@@ -2330,13 +2337,13 @@ Port 22, 23, dan 3306 ditolak dengan exit 1 dan durasi 0 detik. Port 80 membalas
 
 **Gambar 16.2: Dummy-Plug ke Tokyo3-Core**
 
-![Dummy-Plug ke Tokyo3-Core](bukti/soal16-dummy.png)
+![Dummy-Plug ke Tokyo3-Core](bukti/ss/soal16-dummy.png)
 
 Counter rule LOG dan REJECT masing-masing 3 paket, sesuai jumlah percobaan ke port sensitif.
 
 **Gambar 16.3: Counter T3_SCAN**
 
-![Counter T3_SCAN](bukti/soal16-tokyo3-counter.png)
+![Counter T3_SCAN](bukti/ss/soal16-tokyo3-counter.png)
 
 ---
 
@@ -2377,7 +2384,7 @@ Listener port 9000 di Pen-Pen dan Zeruel (`scripts/listener-9000.sh`):
 
 **Gambar 17.1: Rule DNAT Fuyutsuki**
 
-![Rule DNAT Fuyutsuki](bukti/soal17-fuyutsuki-config.png)
+![Rule DNAT Fuyutsuki](bukti/ss/soal17-fuyutsuki-config.png)
 
 ### Testing
 
@@ -2400,25 +2407,25 @@ Di Casper muncul `Connection to 192.217.4.82 9000 port [tcp/*] succeeded!`, jadi
 
 **Gambar 17.2: Casper kirim pesan ke IP Zeruel**
 
-![Casper kirim pesan ke IP Zeruel](bukti/soal17-casper.png)
+![Casper kirim pesan ke IP Zeruel](bukti/ss/soal17-casper.png)
 
 Pesan dari Casper muncul di log Pen-Pen.
 
 **Gambar 17.3: Log Pen-Pen**
 
-![Log Pen-Pen](bukti/soal17-penpen.png)
+![Log Pen-Pen](bukti/ss/soal17-penpen.png)
 
 Log Zeruel kosong.
 
 **Gambar 17.4: Log Zeruel**
 
-![Log Zeruel](bukti/soal17-zeruel.png)
+![Log Zeruel](bukti/ss/soal17-zeruel.png)
 
 Di tabel conntrack Fuyutsuki terlihat koneksi aslinya `src=192.217.4.58 dst=192.217.4.82`, tetapi yang membalas adalah `src=192.217.3.195 dst=192.217.4.58` (Pen-Pen). Counter DNAT menunjukkan 3 paket.
 
 **Gambar 17.5: Tabel conntrack Fuyutsuki**
 
-![Tabel conntrack Fuyutsuki](bukti/soal17-fuyutsuki-conntrack.png)
+![Tabel conntrack Fuyutsuki](bukti/ss/soal17-fuyutsuki-conntrack.png)
 
 ---
 
@@ -2457,7 +2464,7 @@ iptables -I INPUT 1 -i $WAN_SIDE -d $ZONE -j ZONE_GUARD
 
 **Gambar 18.1: Rule Shigeru**
 
-![Rule Shigeru](bukti/soal18-shigeru-config.png)
+![Rule Shigeru](bukti/ss/soal18-shigeru-config.png)
 
 ### Testing
 
@@ -2486,25 +2493,25 @@ Casper berhasil ping Zeruel dan Radar-Array. Koneksi TCP dari Casper ke Zeruel t
 
 **Gambar 18.2: Casper ke zona**
 
-![Casper ke zona](bukti/soal18-casper.png)
+![Casper ke zona](bukti/ss/soal18-casper.png)
 
 Lilith tidak bisa ping maupun connect ke dalam zona.
 
 **Gambar 18.3: Lilith ke zona**
 
-![Lilith ke zona](bukti/soal18-lilith.png)
+![Lilith ke zona](bukti/ss/soal18-lilith.png)
 
 Zeruel tetap bisa ping dan mengirim pesan ke Lilith, karena koneksinya dimulai dari dalam zona dan balasannya diizinkan.
 
 **Gambar 18.4: Zeruel keluar zona**
 
-![Zeruel keluar zona](bukti/soal18-zeruel.png)
+![Zeruel keluar zona](bukti/ss/soal18-zeruel.png)
 
 Counter `ZONE_GUARD` menunjukkan 7 paket balasan (`ESTABLISHED`), 2 paket ping dari Terminal, dan 10 paket di-drop.
 
 **Gambar 18.5: Counter ZONE_GUARD**
 
-![Counter ZONE_GUARD](bukti/soal18-shigeru-counter.png)
+![Counter ZONE_GUARD](bukti/ss/soal18-shigeru-counter.png)
 
 ---
 
@@ -2536,7 +2543,7 @@ Pada script Shigeru yang lengkap, jump ke `ISOLATE_ARMISAEL` dan `ZONE_GUARD` di
 
 **Gambar 19.1: Rule Shigeru**
 
-![Rule Shigeru](bukti/soal19-shigeru-config.png)
+![Rule Shigeru](bukti/ss/soal19-shigeru-config.png)
 
 Script di **Zeruel** (`/root/zeruel-fw.sh`):
 
@@ -2553,7 +2560,7 @@ done
 
 **Gambar 19.2: Rule Zeruel**
 
-![Rule Zeruel](bukti/soal19-zeruel-config.png)
+![Rule Zeruel](bukti/ss/soal19-zeruel-config.png)
 
 Listener TCP 9000 dinyalakan di Armisael, Zeruel, dan Lilith:
 
@@ -2593,31 +2600,31 @@ Semua ping dari Armisael ke Seele, Zeruel, dan Lilith 100% packet loss, dan semu
 
 **Gambar 19.3: Armisael terisolasi**
 
-![Armisael terisolasi](bukti/soal19-armisael.png)
+![Armisael terisolasi](bukti/ss/soal19-armisael.png)
 
 Dari Zeruel, ping dan nc ke Seele serta Lilith berhasil semua (exit 0).
 
 **Gambar 19.4: Zeruel tetap bisa komunikasi**
 
-![Zeruel tetap bisa komunikasi](bukti/soal19-zeruel.png)
+![Zeruel tetap bisa komunikasi](bukti/ss/soal19-zeruel.png)
 
 Log listener Lilith hanya berisi pesan `zeruel`, tidak ada pesan dari Armisael.
 
 **Gambar 19.5: Log Lilith**
 
-![Log Lilith](bukti/soal19-lilith.png)
+![Log Lilith](bukti/ss/soal19-lilith.png)
 
 Counter di Zeruel menunjukkan 5 paket dari Armisael di-drop.
 
 **Gambar 19.6: Counter Zeruel**
 
-![Counter Zeruel](bukti/soal19-zeruel-counter.png)
+![Counter Zeruel](bukti/ss/soal19-zeruel-counter.png)
 
 Counter di Shigeru menunjukkan 10 paket dari Armisael di-drop.
 
 **Gambar 19.7: Counter Shigeru**
 
-![Counter Shigeru](bukti/soal19-shigeru-counter.png)
+![Counter Shigeru](bukti/ss/soal19-shigeru-counter.png)
 
 ---
 
@@ -2708,39 +2715,39 @@ Jumlah baris setelah pemulihan pertama dan kedua sama persis dengan kondisi awal
 
 **Gambar 20.1: Soal 20 di Gendou**
 
-![Soal 20 di Gendou](bukti/soal20-gendou.png)
+![Soal 20 di Gendou](bukti/ss/soal20-gendou.png)
 
 **Gambar 20.2: Soal 20 di Shigeru**
 
-![Soal 20 di Shigeru](bukti/soal20-shigeru.png)
+![Soal 20 di Shigeru](bukti/ss/soal20-shigeru.png)
 
 **Gambar 20.3: Soal 20 di Tokyo3-Core**
 
-![Soal 20 di Tokyo3-Core](bukti/soal20-tokyo3.png)
+![Soal 20 di Tokyo3-Core](bukti/ss/soal20-tokyo3.png)
 
 Setelah pemulihan, ketiga node berfungsi seperti semula. Lilith masih bisa ping 8.8.8.8, jadi NAT di Gendou jalan.
 
 **Gambar 20.4: Lilith ping 8.8.8.8**
 
-![Lilith ping 8.8.8.8](bukti/soal20-fungsi-lilith-internet.png)
+![Lilith ping 8.8.8.8](bukti/ss/soal20-fungsi-lilith-internet.png)
 
 Casper masih bisa ping Zeruel (pengecualian Terminal di Shigeru jalan).
 
 **Gambar 20.5: Casper ping Zeruel**
 
-![Casper ping Zeruel](bukti/soal20-fungsi-casper.png)
+![Casper ping Zeruel](bukti/ss/soal20-fungsi-casper.png)
 
 Lilith tetap tidak bisa ping Zeruel, dan ping rapat ke Tokyo3-Core kehilangan 33% paket (rate limit jalan).
 
 **Gambar 20.6: Lilith ke Zeruel dan Tokyo3-Core**
 
-![Lilith ke Zeruel dan Tokyo3-Core](bukti/soal20-fungsi-lilith.png)
+![Lilith ke Zeruel dan Tokyo3-Core](bukti/ss/soal20-fungsi-lilith.png)
 
 Dummy-Plug ke port 22 Tokyo3-Core tetap langsung ditolak.
 
 **Gambar 20.7: Dummy-Plug ke port 22**
 
-![Dummy-Plug ke port 22](bukti/soal20-fungsi-dummy.png)
+![Dummy-Plug ke port 22](bukti/ss/soal20-fungsi-dummy.png)
 
 ---
 
